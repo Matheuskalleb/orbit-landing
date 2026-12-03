@@ -1,5 +1,5 @@
-export const audiences = [["🎮", "Streamers"], ["🎙️", "Podcasters"], ["📚", "Educators"], ["🏢", "Media Companies"], ["🎬", "Content Creators"]] as const;
-export const graphPairs = [["🎮 Gaming", "🎙 Podcast", "42%"], ["🎙 Podcast", "🧠 AI", "35%"], ["🧠 AI", "📚 Education", "28%"]] as const;
-export const networkStats = [["128K", "Members"], ["2.4M", "Views"], ["4", "Worlds"]] as const;
-export const demoWorlds = [["🎮", "Gaming", "48.2K members"], ["🎙️", "Podcast", "21.7K members"], ["🧠", "AI", "33.9K members"], ["🏎️", "Cars", "15.4K members"]] as const;
-export const networkLinks = [["/network", "Network", "Members, views & revenue"], ["/world", "Worlds", "Content, streams & discussions"], ["/community", "Community", "Channels for every World"], ["/analytics", "Creator Graph™", "How your communities move"]] as const;
+export const audiences = [["🎮", "Streamers"], ["🎙️", "Podcasters"], ["📚", "Educadores"], ["🏢", "Empresas de mídia"], ["🎬", "Criadores de conteúdo"], ["✨", "Criadores com múltiplas audiências"]] as const;
+export const graphPairs = [["🎮 Gaming", "🎙 Podcast", "42%"], ["🎙 Podcast", "🧠 IA", "35%"], ["🧠 IA", "📚 Educação", "28%"]] as const;
+export const networkStats = [["128K", "Membros"], ["2.4M", "Visualizações"], ["4", "Worlds"]] as const;
+export const demoWorlds = [["🎮", "Gaming", "48.2K membros"], ["🎙️", "Podcast", "21.7K membros"], ["🧠", "IA", "33.9K membros"], ["🏎️", "Automobilismo", "15.4K membros"]] as const;
+export const networkLinks = [["/network", "Network", "Membros, visualizações e receita"], ["/world", "Worlds", "Conteúdo, lives e discussões"], ["/community", "Comunidade", "Canais para cada World"], ["/analytics", "Creator Graph™", "Como sua audiência se move"]] as const;

@@ -25,7 +25,7 @@ export function TopNav() {
   return (
     <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
       <a href="#top" className="font-display text-2xl font-bold">ORBIT</a>
-      <a href="#access" className="rounded-full border border-border px-4 py-2 text-sm">Join the Network</a>
+      <a href="#access" className="rounded-full border border-border px-4 py-2 text-sm">Entrar na Orbit</a>
     </nav>
   );
 }

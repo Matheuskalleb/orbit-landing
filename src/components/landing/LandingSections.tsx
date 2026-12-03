@@ -99,11 +99,11 @@ export function NetworkMockup() {
         <div className="rounded-2xl border border-border bg-background p-5 md:p-7">
           <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-start">
             <div>
-              <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">One Network</p>
-              <h3 className="mt-2 font-display text-4xl">Your Network</h3>
-              <p className="mt-2 text-sm text-muted-foreground">Every World. One audience.</p>
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Uma Network</p>
+              <h3 className="mt-2 font-display text-4xl">Sua Network</h3>
+              <p className="mt-2 text-sm text-muted-foreground">Cada World. Uma audiência.</p>
             </div>
-            <span className="glass w-fit rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-primary-glow">Ecosystem live</span>
+            <span className="glass w-fit rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-wider text-primary-glow">Ecossistema ativo</span>
           </div>
           <div className="mt-7 grid grid-cols-3 gap-3 border-y border-border py-5">
             {networkStats.map(([value, label]) => (
@@ -122,10 +122,10 @@ export function NetworkMockup() {
         </div>
         <div className="grid gap-3">
           <div className="rounded-2xl border border-border bg-background p-5 md:p-6">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary-glow">One Community</p>
-            <h3 className="mt-2 text-xl font-medium">Everyone belongs here.</h3>
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary-glow">Uma comunidade</p>
+            <h3 className="mt-2 text-xl font-medium">Todos pertencem aqui.</h3>
             <div className="mt-5 space-y-2 text-sm">
-              {["# announcements", "# gaming-general", "# podcast-ideas", "# ai-lab"].map((channel, index) => (
+              {["# avisos", "# gaming-geral", "# ideias-podcast", "# lab-ia"].map((channel, index) => (
                 <p key={channel} className={`rounded-lg px-3 py-2 ${index === 1 ? "bg-secondary text-foreground" : "text-muted-foreground"}`}>{channel}</p>
               ))}
             </div>
@@ -133,9 +133,9 @@ export function NetworkMockup() {
           <div className="relative overflow-hidden rounded-2xl border border-primary/30 bg-primary/5 p-5 md:p-6">
             <div className="grid-bg absolute inset-0 opacity-60" />
             <div className="relative">
-              <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">One Ecosystem</p>
-              <p className="mt-3 text-lg leading-snug">Content, conversations and audience insight stay connected.</p>
-              <p className="mt-4 text-sm text-muted-foreground">No fragmented audience. No starting from zero.</p>
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Um ecossistema</p>
+                <p className="mt-3 text-lg leading-snug">Conteúdo, conversas e insights permanecem conectados.</p>
+                <p className="mt-4 text-sm text-muted-foreground">Sem audiência fragmentada. Sem começar do zero.</p>
             </div>
           </div>
         </div>
@@ -146,10 +146,94 @@ export function NetworkMockup() {
             <p className="font-mono text-xs text-primary">0{index + 1}</p>
             <p className="mt-4 font-medium">{title}</p>
             <p className="mt-1 text-xs text-muted-foreground">{description}</p>
-            <p className="mt-4 text-sm text-primary opacity-0 transition group-hover:opacity-100">Open demo →</p>
+            <p className="mt-4 text-sm text-primary opacity-0 transition group-hover:opacity-100">Abrir demo →</p>
           </a>
         ))}
       </div>
+    </div>
+  );
+}
+
+export function ComparisonSection() {
+  const fragmented = ["YouTube", "Discord", "Podcast", "Curso", "Newsletter", "Comunidade"];
+  const orbitWorlds = ["Gaming", "Podcast", "Comunidade", "Eventos", "Cursos"];
+
+  return (
+    <Section id="before-after" eyebrow="01 — Comparação" title="Hoje vs Orbit">
+      <div className="grid items-stretch gap-4 lg:grid-cols-[1fr_auto_1fr]">
+        <Card className="border-destructive/30">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-destructive">Hoje</p>
+          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-2">
+            {fragmented.map((item) => (
+              <div key={item} className="flex items-center gap-3 rounded-xl border border-border bg-background px-4 py-3">
+                <span className="h-2 w-2 rounded-full bg-muted-foreground" /><span>{item}</span>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 font-display text-3xl">Audiência<br /><span className="italic text-muted-foreground">fragmentada</span></p>
+        </Card>
+
+        <div className="grid place-items-center" aria-hidden="true">
+          <span className="grid h-11 w-11 place-items-center rounded-full border border-border bg-card text-primary lg:hidden">↓</span>
+          <span className="hidden h-11 w-11 place-items-center rounded-full border border-border bg-card text-primary lg:grid">→</span>
+        </div>
+
+        <Card className="border-primary/40 bg-primary/5 shadow-glow">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Orbit Network</p>
+          <div className="mt-6 grid gap-3">
+            {orbitWorlds.map((item) => (
+              <div key={item} className="flex items-center gap-3 rounded-xl border border-primary/20 bg-background px-4 py-3">
+                <span className="h-2 w-2 rounded-full bg-primary shadow-glow" /><span>{item}</span>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 font-display text-3xl">Uma audiência.<br /><span className="italic text-gradient">Um ecossistema.</span></p>
+        </Card>
+      </div>
+    </Section>
+  );
+}
+
+export function EcosystemSection() {
+  const worldsExamples = ["Gaming", "Lives", "Podcast", "Cursos", "Comunidade", "Eventos"];
+
+  return (
+    <Section id="ecosystem" eyebrow="02 — Orbit Network" title="Seu ecossistema. Suas regras.">
+      <p className="-mt-8 mb-10 max-w-2xl text-lg text-muted-foreground">Você define a estrutura.<br />Orbit fornece a infraestrutura.</p>
+      <Card className="grid gap-8 p-6 md:grid-cols-[0.8fr_1.2fr] md:p-8">
+        <div>
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Worlds</p>
+          <h3 className="mt-3 max-w-md font-display text-3xl">Espaços independentes de conteúdo.</h3>
+          <p className="mt-4 text-sm leading-relaxed text-muted-foreground">Cada World representa um tema, formato ou experiência dentro da sua Network.</p>
+        </div>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+          {worldsExamples.map((item) => (
+            <div key={item} className="rounded-xl border border-border bg-background px-4 py-5 text-center text-sm">{item}</div>
+          ))}
+        </div>
+      </Card>
+    </Section>
+  );
+}
+
+export function DemoFlow() {
+  const steps = ["Criador", "Network", "Worlds", "Comunidade"];
+
+  return (
+    <div className="grid items-stretch gap-3 sm:grid-cols-7">
+      {steps.map((step, index) => (
+        <div key={step} className="contents">
+          <div className="rounded-2xl border border-border bg-card px-4 py-5 text-center sm:col-span-1">
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-primary">0{index + 1}</p>
+            <p className="mt-3 font-display text-xl">{step}</p>
+          </div>
+          {index < steps.length - 1 && (
+            <div className="grid place-items-center text-primary" aria-hidden="true">
+              <span className="sm:hidden">↓</span><span className="hidden sm:block">→</span>
+            </div>
+          )}
+        </div>
+      ))}
     </div>
   );
 }
@@ -161,12 +245,12 @@ export function AudienceBand() {
       <div className="relative mx-auto max-w-6xl px-6 py-16 md:py-20">
         <FadeIn>
           <div className="flex flex-wrap items-baseline gap-x-8 gap-y-2 font-display text-4xl leading-tight md:text-6xl">
-            <span>One audience.</span><span>One ecosystem.</span><span className="italic text-gradient">Infinite content spaces.</span>
+            <span>Uma audiência.</span><span>Um ecossistema.</span><span className="italic text-gradient">Espaços infinitos.</span>
           </div>
         </FadeIn>
         <div className="mt-12 flex flex-wrap items-baseline gap-x-6 gap-y-2 border-t border-border pt-8">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Built For</p>
-          <p className="font-display text-2xl italic md:text-3xl">Creators with more than one audience.</p>
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Feito para</p>
+          <p className="font-display text-2xl italic md:text-3xl">Criadores com mais de uma audiência.</p>
         </div>
         <div className="mt-6 flex flex-wrap gap-3">
           {audiences.map(([emoji, name], index) => (
