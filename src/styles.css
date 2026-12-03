@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #f4f4f5;
+  background: #09090b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input { font: inherit; }
+
+@theme {
+  --color-background: #09090b;
+  --color-foreground: #f4f4f5;
+  --color-card: #121217;
+  --color-border: #27272a;
+  --color-secondary: #18181b;
+  --color-muted-foreground: #a1a1aa;
+  --color-primary: #a78bfa;
+  --color-primary-glow: #c4b5fd;
+  --color-primary-foreground: #09090b;
+  --color-destructive: #fb7185;
+  --color-accent: #facc15;
+  --color-input: #27272a;
+  --color-brand: #7c3aed;
+  --font-display: Georgia, serif;
+}
+
+.font-display { font-family: Georgia, "Times New Roman", serif; }
+.font-mono { font-family: "Courier New", monospace; }
+.text-gradient { background: linear-gradient(90deg, #c4b5fd, #7dd3fc); background-clip: text; color: transparent; }
+.glass { border: 1px solid rgb(255 255 255 / 10%); background: rgb(255 255 255 / 5%); backdrop-filter: blur(12px); }
+.shadow-glow { box-shadow: 0 20px 80px rgb(124 58 237 / 18%); }
+.bg-brand { background: #7c3aed; }
+.grid-bg {
+  background-image: linear-gradient(rgb(255 255 255 / 4%) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / 4%) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
