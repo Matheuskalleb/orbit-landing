@@ -17,7 +17,7 @@ export default function Landing() {
           <FadeIn>
             <span className="glass inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs text-muted-foreground"><span className="h-1.5 w-1.5 rounded-full bg-primary-glow" />Onboarding criadores fundadores</span>
             <h1 className="mt-6 font-display text-6xl leading-[0.95] md:text-8xl">O seu universo criativo <span className="text-gradient italic">começa aqui.</span></h1>
-            <p className="mt-6 max-w-md text-lg text-muted-foreground">Organize conteúdo, comunidade e audiência em um único ecossistema.<br />Sem depender de múltiplos canais, servidores e plataformas desconectadas.</p>
+            <p className="mt-6 max-w-md text-lg text-muted-foreground">Organize conteúdo, comunidade e audiência em um único ecossistema.<br />Sem depender de múltiplos canais, comunidades e plataformas desconectadas.</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a href="#access" className="rounded-full bg-foreground px-6 py-3 text-center text-sm font-medium text-background">Quero fazer parte</a>
               <a href="#demo" className="glass inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm transition hover:border-primary/50"><span className="grid h-5 w-5 place-items-center rounded-full bg-brand text-[9px] text-primary-foreground">▶</span>Veja a Orbit em ação</a>
@@ -29,12 +29,12 @@ export default function Landing() {
 
       <AudienceBand />
 
-      <Section id="shift" eyebrow="A mudança" title="A internet mudou. A infraestrutura dos criadores não.">
+      <Section id="shift" eyebrow="A mudança" title="Criadores evoluíram. A infraestrutura precisa evoluir com eles.">
         <div className="grid gap-4 md:grid-cols-2">
-          <Card><p className="font-mono text-xs text-muted-foreground">ANTES</p><p className="mt-3 text-2xl">Criadores eram canais.</p></Card>
-          <Card><p className="font-mono text-xs text-muted-foreground">AGORA</p><p className="mt-3 text-2xl">Criadores são empresas de mídia.</p></Card>
+          <Card><p className="font-mono text-xs text-muted-foreground">ANTES</p><p className="mt-3 text-2xl">YouTube deu aos criadores liberdade para publicar.</p></Card>
+          <Card><p className="font-mono text-xs text-muted-foreground">AGORA</p><p className="mt-3 text-2xl">Orbit dá aos criadores liberdade para organizar todo o seu ecossistema.</p></Card>
         </div>
-        <p className="mt-10 text-center font-display text-4xl italic text-gradient md:text-5xl">Orbit é feito para o que os criadores se tornaram.</p>
+        <p className="mt-10 text-center font-display text-4xl italic text-gradient md:text-5xl">Uma plataforma para o que os criadores se tornaram.</p>
       </Section>
 
       <ComparisonSection />
@@ -87,8 +87,9 @@ export default function Landing() {
         </Card>
       </Section>
 
-      <Section id="analytics" eyebrow="05 — Creator Graph™" title="Creator Graph™">
-        <p className="-mt-8 mb-4 font-display text-3xl italic text-muted-foreground">Descubra para onde sua audiência vai em seguida.</p>
+      <Section id="analytics" eyebrow="05 — Tecnologia proprietária" title="Creator Graph™">
+        <p className="-mt-8 mb-2 font-mono text-xs uppercase tracking-[0.2em] text-primary">Mapeamento proprietário de audiência</p>
+        <p className="mt-4 mb-4 font-display text-3xl italic text-muted-foreground">Descubra para onde sua audiência vai em seguida.</p>
         <p className="mb-10 max-w-2xl text-muted-foreground">Entenda como diferentes interesses se conectam dentro do seu ecossistema.</p>
                 <div className="grid gap-4 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="rounded-3xl border border-primary/20 bg-primary/5 p-4 shadow-glow md:p-8"><MiniGraph /></div>

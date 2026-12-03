@@ -155,8 +155,8 @@ export function NetworkMockup() {
 }
 
 export function ComparisonSection() {
-  const fragmented = ["YouTube", "Discord", "Podcast", "Curso", "Newsletter", "Comunidade"];
-  const orbitWorlds = ["Gaming", "Podcast", "Comunidade", "Eventos", "Cursos"];
+  const fragmented = ["YouTube", "Discord", "Podcast", "Newsletter", "Cursos"];
+  const orbitWorlds = ["Gaming", "Podcast", "Community", "Events", "Education"];
 
   return (
     <Section id="before-after" eyebrow="01 — Comparação" title="Hoje vs Orbit">
@@ -198,12 +198,12 @@ export function EcosystemSection() {
   const worldsExamples = ["Gaming", "Lives", "Podcast", "Cursos", "Comunidade", "Eventos"];
 
   return (
-    <Section id="ecosystem" eyebrow="02 — Orbit Network" title="Seu ecossistema. Suas regras.">
+    <Section id="ecosystem" eyebrow="02 — Orbit Network" title="Seu Ecossistema. Suas Regras.">
       <p className="-mt-8 mb-10 max-w-2xl text-lg text-muted-foreground">Você define a estrutura.<br />Orbit fornece a infraestrutura.</p>
       <Card className="grid gap-8 p-6 md:grid-cols-[0.8fr_1.2fr] md:p-8">
         <div>
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-primary">Worlds</p>
-          <h3 className="mt-3 max-w-md font-display text-3xl">Espaços independentes de conteúdo.</h3>
+          <h3 className="mt-3 max-w-md font-display text-3xl">Espaços independentes de conteúdo dentro do seu ecossistema.</h3>
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground">Cada World representa um tema, formato ou experiência dentro da sua Network.</p>
         </div>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
