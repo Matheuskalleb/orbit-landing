@@ -17,9 +17,9 @@ export default function Landing() {
           <FadeIn>
             <span className="glass inline-flex items-center gap-2 rounded-full px-3 py-1 text-xs text-muted-foreground"><span className="h-1.5 w-1.5 rounded-full bg-primary-glow" />Onboarding criadores fundadores</span>
             <h1 className="mt-6 font-display text-6xl leading-[0.95] md:text-8xl">O seu universo criativo <span className="text-gradient italic">começa aqui.</span></h1>
-            <p className="mt-6 max-w-md text-lg text-muted-foreground">Organize conteúdo, comunidade e audiência em um único ecossistema.<br />Sem depender de múltiplos canais, comunidades e plataformas desconectadas.</p>
+            <p className="mt-6 max-w-md text-lg text-muted-foreground">Organize conteúdo, comunidade e audiência em um único ecossistema.<br />Sem fragmentar sua marca entre múltiplas plataformas.</p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a href="#access" className="rounded-full bg-foreground px-6 py-3 text-center text-sm font-medium text-background">Quero fazer parte</a>
+              <a href="#access" className="rounded-full bg-foreground px-6 py-3 text-center text-sm font-medium text-background">Comece seu Ecossistema</a>
               <a href="#demo" className="glass inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm transition hover:border-primary/50"><span className="grid h-5 w-5 place-items-center rounded-full bg-brand text-[9px] text-primary-foreground">▶</span>Veja a Orbit em ação</a>
             </div>
           </FadeIn>
@@ -80,7 +80,7 @@ export default function Landing() {
             {["# avisos", "# gaming-geral", "# cortes", "# ideias-podcast", "# lab-ia"].map((c, i) => <p key={c} className={`rounded px-2 py-1.5 ${i === 1 ? "bg-secondary text-foreground" : ""}`}>{c}</p>)}
           </div>
           <div className="space-y-4 p-6 text-sm">
-            {[["Host", "Ranked hoje às 21h — quem entra?"], ["nova_k", "Eu vou. Trouxe os melhores cortes da semana 🔥"], ["drift", "Podemos fazer uma live crossover Cars x Gaming?"]].map(([u, m]) => (
+            {[["Host", "Ranked hoje às 21h — quem entra?"], ["nova_k", "Eu vou. Trouxe os melhores cortes da semana 🔥"], ["drift", "Podemos fazer uma live crossover Automobilismo x Gaming?"]].map(([u, m]) => (
               <div key={m} className="flex gap-3"><div className="h-8 w-8 shrink-0 rounded-full bg-brand" /><div><p className="font-medium">{u}</p><p className="text-muted-foreground">{m}</p></div></div>
             ))}
           </div>
@@ -88,13 +88,13 @@ export default function Landing() {
       </Section>
 
       <Section id="analytics" eyebrow="05 — Tecnologia proprietária" title="Creator Graph™">
-        <p className="-mt-8 mb-2 font-mono text-xs uppercase tracking-[0.2em] text-primary">Mapeamento proprietário de audiência</p>
+        <p className="-mt-8 mb-2 font-mono text-xs uppercase tracking-[0.2em] text-primary">Tecnologia proprietária</p>
         <p className="mt-4 mb-4 font-display text-3xl italic text-muted-foreground">Descubra para onde sua audiência vai em seguida.</p>
         <p className="mb-10 max-w-2xl text-muted-foreground">Entenda como diferentes interesses se conectam dentro do seu ecossistema.</p>
                 <div className="grid gap-4 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="rounded-3xl border border-primary/20 bg-primary/5 p-4 shadow-glow md:p-8"><MiniGraph /></div>
           <div className="grid gap-3">
-            {[["Evolui", "Cada novo World torna o mapa mais preciso. O graph ganha valor com o tempo."], ["Só seu", "Nenhuma plataforma enxerga sua audiência entre Gaming, Podcast e IA ao mesmo tempo. Você vê."], ["Não se compra", "Seguidores são alugados. Um mapa vivo da sua audiência é seu."]].map(([title, body], i) => (
+            {[["Evolui", "Cada novo World deixa o Creator Graph mais preciso sobre os interesses da sua audiência."], ["Só seu", "Descubra como as pessoas de Gaming, Podcast e IA se relacionam dentro da sua marca."], ["Ganha contexto", "Seu ecossistema revela conexões que canais isolados não conseguem enxergar."]].map(([title, body], i) => (
               <FadeIn key={title} delay={i * 0.1} className="h-full">
                 <Card className="h-full border-primary/20">
                   <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-primary">{title}</p>
@@ -126,7 +126,7 @@ export default function Landing() {
             {done ? <p className="mt-8 text-primary-glow">Você entrou na lista. Em breve entraremos em contato.</p> : (
               <form onSubmit={(e) => { e.preventDefault(); setDone(true); }} className="mx-auto mt-8 flex max-w-lg flex-col gap-2 sm:flex-row">
                 <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" required placeholder="voce@criador.com" className="flex-1 rounded-full border border-input bg-background px-5 py-3 text-sm outline-none focus:border-primary" />
-                <button type="submit" className="rounded-full bg-brand px-6 py-3 text-sm font-medium text-primary-foreground">Quero ser criador fundador</button>
+                <button type="submit" className="rounded-full bg-brand px-6 py-3 text-sm font-medium text-primary-foreground">Entrar para os Criadores Fundadores</button>
               </form>
             )}
           </div>

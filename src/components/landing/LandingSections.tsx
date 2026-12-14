@@ -64,7 +64,7 @@ export function MiniGraph() {
             <span className="min-w-0 flex-1 rounded-xl bg-secondary px-2 py-2 text-center text-xs md:rounded-full md:px-4 md:text-sm">{source}</span>
             <div className="relative h-px w-8 shrink-0 bg-border md:w-auto md:flex-1">
               <motion.span className="absolute -top-1 h-2 w-2 rounded-full bg-primary shadow-glow" animate={{ left: ["0%", "100%", "0%"] }} transition={{ duration: 3 + index, repeat: Infinity, ease: "easeInOut" }} />
-              <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap font-mono text-[10px] text-primary md:text-xs">←→ {value} shared</span>
+              <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap font-mono text-[10px] text-primary md:text-xs">←→ {value} conexão</span>
             </div>
             <span className="min-w-0 flex-1 rounded-xl bg-secondary px-2 py-2 text-center text-xs md:rounded-full md:px-4 md:text-sm">{target}</span>
           </div>
@@ -155,8 +155,8 @@ export function NetworkMockup() {
 }
 
 export function ComparisonSection() {
-  const fragmented = ["YouTube", "Discord", "Podcast", "Newsletter", "Cursos"];
-  const orbitWorlds = ["Gaming", "Podcast", "Community", "Events", "Education"];
+  const fragmented = ["YouTube", "Discord", "Podcast", "Newsletter", "Assinaturas"];
+  const orbitWorlds = ["Uma Network", "Muitos espaços de conteúdo", "Uma comunidade"];
 
   return (
     <Section id="before-after" eyebrow="01 — Comparação" title="Hoje vs Orbit">
@@ -195,7 +195,7 @@ export function ComparisonSection() {
 }
 
 export function EcosystemSection() {
-  const worldsExamples = ["Gaming", "Lives", "Podcast", "Cursos", "Comunidade", "Eventos"];
+  const worldsExamples = ["Gaming", "Ao vivo", "Podcast", "Cursos", "Comunidade", "Eventos"];
 
   return (
     <Section id="ecosystem" eyebrow="02 — Orbit Network" title="Seu Ecossistema. Suas Regras.">
